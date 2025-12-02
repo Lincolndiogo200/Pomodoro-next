@@ -1,0 +1,37 @@
+[
+  {
+    "type": "body",
+    "description": "Em pé, leve um pé atrás do outro e incline o tronco para frente alongando a panturrilha. Troque o lado após 10 segundos.",
+    "amount": 70
+  },
+  {
+    "type": "body",
+    "description": "Sentado, estenda uma perna à frente e puxe a ponta do pé para si com as mãos. Troque a perna após 10 segundos.",
+    "amount": 60
+  },
+  {
+    "type": "body",
+    "description": "Em pé, entrelace as mãos acima da cabeça e estique os braços para cima, mantendo a postura por 15 segundos.",
+    "amount": 50
+  },
+  {
+    "type": "body",
+    "description": "De pé ou sentado, incline a cabeça suavemente para o lado até sentir alongar o pescoço. Troque o lado após 10 segundos.",
+    "amount": 40
+  },
+  {
+    "type": "body",
+    "description": "Sentado, abra bem os braços para trás expandindo o peito e segure por 12 segundos.",
+    "amount": 60
+  },
+  {
+    "type": "body",
+    "description": "Em pé, segure seu tornozelo e puxe o pé em direção ao glúteo para alongar a coxa. Troque a perna após 10 segundos.",
+    "amount": 80
+  },
+  {
+    "type": "body",
+    "description": "Sentado, gire o tronco para a direita e segure a posição por 10 segundos. Repita para a esquerda.",
+    "amount": 55
+  }
+]
